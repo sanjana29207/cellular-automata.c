@@ -19,6 +19,7 @@ int main() {
 		 printf(next[i] = current[i - 1] ^ current[i + 1]);
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i];
+	printf("thank you");
     }
 
     return 0;
