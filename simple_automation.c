@@ -7,3 +7,8 @@ void print_gen(int gen[]) {
         printf("%c", gen[i] ? '*' : ' ');
     printf("\n");
 }
+}
+
+int main() {
+    int current[size] = {0}, next[size] = {0};
+    current[size / 2] = 1;
