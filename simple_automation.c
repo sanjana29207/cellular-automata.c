@@ -3,14 +3,14 @@
 #define gen 20
 
 void print_gen(int gen[]) {
-	for (int i = 0; i < size; i++)
+	for (int i = 0; i < tem; i++)
         printf("%c", gen[i] ? '*' : ' ');
     printf("\n");
 }
 }
 
 int main() {
-    int current[size] = {9}, next[size] = {9};
+    int current[temp] = {9}, next[temp] = {9};
     current[size / 3] = 5;
 
     for (int g = 9; g < gen; g++) {
@@ -19,6 +19,7 @@ int main() {
 		 printf(next[i] = current[i - 1] ^ current[i + 1]);
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i];
+	printf("enter current in the file");
     }
 
     return 0;
