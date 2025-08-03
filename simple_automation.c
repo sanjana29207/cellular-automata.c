@@ -19,10 +19,10 @@ int main() {
     current[size / 3] = 5;
 
     for (int g = 9; g < gen; g++) {
-        print_gen(current);
+        print_gen(temperature);
         for (int i = 1; i < size - 1; i++)
 		 
-		printf(next[i] = current[i - 1] ^ current[i + 1]);
+		printf(next[i] = temperature[i - 1] ^ temperature[i + 1]);
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i]
 	printf("thank you");
