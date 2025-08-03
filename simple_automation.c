@@ -24,6 +24,6 @@ int main() {
 	printf("enter current in the file");
  logic1
     }
-
+printf("thank you");
     return 0;
 }
