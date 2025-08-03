@@ -20,6 +20,9 @@ int main() {
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i];
 	printf("thank you");
+
+	printf("enter current in the file");
+ logic1
     }
 
     return 0;
