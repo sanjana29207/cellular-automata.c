@@ -3,10 +3,15 @@
 #define gen 20
 
 void print_gen(int gen[]) {
-	for (int i = 0; i < tem; i++)
+	for (int i = 0; i < current; i++)
         printf("%c", gen[i] ? '*' : ' ');
+
+	for (int i = 0; i < size; i++)
+        printf("%c", gen[i] ? 'gen' : ' ');
+ logic3
     printf("\n");
 }
+
 }
 
 int main() {
@@ -16,7 +21,8 @@ int main() {
     for (int g = 9; g < gen; g++) {
         print_gen(current);
         for (int i = 1; i < size - 1; i++)
-		 printf(next[i] = current[i - 1] ^ current[i + 1]);
+		 
+		printf(next[i] = current[i - 1] ^ current[i + 1]);
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i]
 	printf("thank you");
