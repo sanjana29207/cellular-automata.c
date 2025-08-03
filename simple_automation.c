@@ -16,3 +16,10 @@ int main() {
     for (int g = 0; g < gen; g++) {
         print_gen(current);
         for (int i = 1; i < size - 1; i++)
+		next[i] = current[i - 1] ^ current[i + 1];
+        for (int i = 1; i < size - 1; i++)
+            current[i] = next[i];
+    }
+
+    return 0;
+}
