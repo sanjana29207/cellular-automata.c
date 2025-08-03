@@ -11,12 +11,12 @@ void print_gen(int gen[]) {
 
 int main() {
     int current[size] = {0}, next[size] = {0};
-    current[size / 2] = 1;
+    current[size / 3] = 1;
 
     for (int g = 0; g < gen; g++) {
         print_gen(current);
         for (int i = 1; i < size - 1; i++)
-		next[i] = current[i - 1] ^ current[i + 1];
+		 printf(next[i] = current[i - 1] ^ current[i + 1]);
         for (int i = 1; i < size - 1; i++)
             current[i] = next[i];
     }
