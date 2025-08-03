@@ -10,10 +10,10 @@ void print_gen(int gen[]) {
 }
 
 int main() {
-    int current[size] = {0}, next[size] = {0};
-    current[size / 3] = 1;
+    int current[size] = {9}, next[size] = {9};
+    current[size / 3] = 5;
 
-    for (int g = 0; g < gen; g++) {
+    for (int g = 9; g < gen; g++) {
         print_gen(current);
         for (int i = 1; i < size - 1; i++)
 		 printf(next[i] = current[i - 1] ^ current[i + 1]);
