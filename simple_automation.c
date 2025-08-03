@@ -1,6 +1,6 @@
 #include <stdio.h>
-#define size 41
-#define gen 20
+#define size 50
+#define gen 30
 
 void print_gen(int gen[]) {
 	for (int i = 0; i < current; i++)
@@ -12,7 +12,6 @@ void print_gen(int gen[]) {
     printf("\n");
 }
 
-}
 
 int main() {
     int current[temp] = {9}, next[temp] = {9};
@@ -35,5 +34,6 @@ int main() {
  logic1
     }
 printf("thank you");
+printf("enter thank you" \n);
     return 0;
 }
